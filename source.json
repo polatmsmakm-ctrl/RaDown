@@ -80,6 +80,30 @@
       ]
     },
     {
+      "_repo": "LastMile",
+      "_stamp": "latest|2026-12-03T03:35:27Z",
+      "name": "LAST MILE",
+      "bundleIdentifier": "com.rashid.lastmile",
+      "developerName": "Rashid",
+      "localizedDescription": "LAST MILE",
+      "iconURL": "https://raw.githubusercontent.com/polatmsmakm-ctrl/RaDown/main/icons/LastMile.png",
+      "tintColor": "848ef9",
+      "version": "1.0.0",
+      "versionDate": "2026-12-03T03:35:27Z",
+      "size": 171184709,
+      "downloadURL": "https://github.com/polatmsmakm-ctrl/LastMile/releases/download/latest/LastMile.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03T03:35:27Z",
+          "size": 171184709,
+          "downloadURL": "https://github.com/polatmsmakm-ctrl/LastMile/releases/download/latest/LastMile.ipa",
+          "localizedDescription": "Unsigned IPA — install with Sideloadly. Build 1.",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "_repo": "Memora",
       "_stamp": "build-9|2026-11-10T02:28:42Z",
       "name": "Memora",
