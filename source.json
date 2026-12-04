@@ -128,6 +128,30 @@
       ]
     },
     {
+      "_repo": "morse-ar",
+      "_stamp": "build-1|2026-12-03T18:53:50Z",
+      "name": "MORSE AR",
+      "bundleIdentifier": "com.rashid.morsear",
+      "developerName": "Rashid",
+      "localizedDescription": "MORSE AR",
+      "iconURL": "https://raw.githubusercontent.com/polatmsmakm-ctrl/RaDown/main/icons/morse-ar.png",
+      "tintColor": "848ef9",
+      "version": "1.0.0",
+      "versionDate": "2026-12-03T18:53:50Z",
+      "size": 1027100,
+      "downloadURL": "https://github.com/polatmsmakm-ctrl/morse-ar/releases/download/build-1/MorseAR.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-03T18:53:50Z",
+          "size": 1027100,
+          "downloadURL": "https://github.com/polatmsmakm-ctrl/morse-ar/releases/download/build-1/MorseAR.ipa",
+          "localizedDescription": "Unsigned IPA (Release). Install with Sideloadly using your Apple ID.\nCommit: 2cf20eb51fa0143357adb5b1a3238eb53acd71ba\n",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "_repo": "Shilla",
       "_stamp": "build-21|2026-11-05T14:06:27Z",
       "name": "Jelly Jum",
