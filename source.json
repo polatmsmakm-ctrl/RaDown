@@ -152,6 +152,31 @@
       ]
     },
     {
+      "_repo": "rashaqa",
+      "_stamp": "app|2026-12-14T11:48:46Z",
+      "name": "رشاقة",
+      "bundleIdentifier": "com.rashaqa.app",
+      "developerName": "Rashid",
+      "subtitle": "تطبيق رشاقة: جدول غذائي، حاسبة سعرات، وجدول تمارين علوي/سفلي مع فيديو لكل تمرين",
+      "localizedDescription": "تطبيق رشاقة: جدول غذائي، حاسبة سعرات، وجدول تمارين علوي/سفلي مع فيديو لكل تمرين",
+      "iconURL": "https://raw.githubusercontent.com/polatmsmakm-ctrl/RaDown/main/icons/rashaqa.png",
+      "tintColor": "848ef9",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T11:48:46Z",
+      "size": 8280361,
+      "downloadURL": "https://github.com/polatmsmakm-ctrl/rashaqa/releases/download/app/Rashaqa.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-14T11:48:46Z",
+          "size": 8280361,
+          "downloadURL": "https://github.com/polatmsmakm-ctrl/rashaqa/releases/download/app/Rashaqa.ipa",
+          "localizedDescription": "**رشاقة** — بناء 23 (0f124a1)\n\nحمّلي ملف **Rashaqa.ipa** وثبّتيه عن طريق Sideloadly.\n\nرابط ثابت لآخر نسخة دائماً:\nhttps://github.com/polatmsmakm-ctrl/rashaqa/releases/latest/download/Rashaqa.ipa\n",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "_repo": "Shilla",
       "_stamp": "build-21|2026-11-05T14:06:27Z",
       "name": "Jelly Jum",
