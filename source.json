@@ -153,7 +153,7 @@
     },
     {
       "_repo": "rashaqa",
-      "_stamp": "app|2026-12-19T07:32:10Z",
+      "_stamp": "app|2026-12-21T06:40:24Z",
       "name": "رشاقة",
       "bundleIdentifier": "com.rashaqa.app",
       "developerName": "Rashid",
@@ -162,16 +162,16 @@
       "iconURL": "https://raw.githubusercontent.com/polatmsmakm-ctrl/RaDown/main/icons/rashaqa.png",
       "tintColor": "848ef9",
       "version": "1.0.0",
-      "versionDate": "2026-12-19T07:32:10Z",
-      "size": 9093143,
+      "versionDate": "2026-12-21T06:40:24Z",
+      "size": 9174315,
       "downloadURL": "https://github.com/polatmsmakm-ctrl/rashaqa/releases/download/app/Rashaqa.ipa",
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-19T07:32:10Z",
-          "size": 9093143,
+          "date": "2026-12-21T06:40:24Z",
+          "size": 9174315,
           "downloadURL": "https://github.com/polatmsmakm-ctrl/rashaqa/releases/download/app/Rashaqa.ipa",
-          "localizedDescription": "**رشاقة** — بناء 34 (3574ab0)\n\nحمّلي ملف **Rashaqa.ipa** وثبّتيه عن طريق Sideloadly.\n\nرابط ثابت لآخر نسخة دائماً:\nhttps://github.com/polatmsmakm-ctrl/rashaqa/releases/latest/download/Rashaqa.ipa\n",
+          "localizedDescription": "**رشاقة** — بناء 36 (45741ac)\n\nحمّلي ملف **Rashaqa.ipa** وثبّتيه عن طريق Sideloadly.\n\nرابط ثابت لآخر نسخة دائماً:\nhttps://github.com/polatmsmakm-ctrl/rashaqa/releases/latest/download/Rashaqa.ipa\n",
           "minOSVersion": "16.0"
         }
       ]
